@@ -1,3 +1,6 @@
+using FashionConnectDataLayer;
+using Microsoft.EntityFrameworkCore;
+
 namespace FashionConnectApplication
 {
     public class Program
@@ -8,6 +11,11 @@ namespace FashionConnectApplication
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+
+            builder.Services.AddDbContext<FashionAppDbContext>(options =>
+            
+                options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"))
+            );
 
             var app = builder.Build();
 
