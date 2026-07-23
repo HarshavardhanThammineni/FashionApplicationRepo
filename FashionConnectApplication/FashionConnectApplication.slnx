@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FashionConnectApplication/FashionConnectApplication.csproj" />
+  <Project Path="FashionConnectComponents/FashionConnectComponents.csproj" />
+  <Project Path="FashionConnectDataLayer/FashionConnectDataLayer.csproj" />
+</Solution>
